@@ -4,6 +4,10 @@ All notable changes to Gapura are listed here. The format follows [Keep a Change
 
 ## [Unreleased]
 
+### Fixed
+
+- Firmware builds again: the platform is pinned to Arduino core 3.3.12 instead of following `stable`.
+
 ## [0.1.0] - 2026-10-11
 
 First public release of Gapura in this repository.
