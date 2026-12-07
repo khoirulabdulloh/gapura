@@ -10,16 +10,16 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SkillsHUB-Electronics/gapura/actions/workflows/ci.yml"><img src="https://github.com/SkillsHUB-Electronics/gapura/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"/></a>
-  <a href="https://github.com/SkillsHUB-Electronics/gapura/actions/workflows/pages.yml"><img src="https://github.com/SkillsHUB-Electronics/gapura/actions/workflows/pages.yml/badge.svg?branch=main" alt="Dashboard deploy"/></a>
-  <a href="https://github.com/SkillsHUB-Electronics/gapura/releases"><img src="https://img.shields.io/github/v/release/SkillsHUB-Electronics/gapura?include_prereleases&sort=semver" alt="Release"/></a>
+  <a href="https://github.com/khoirulabdulloh/gapura/actions/workflows/ci.yml"><img src="https://github.com/khoirulabdulloh/gapura/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"/></a>
+  <a href="https://github.com/khoirulabdulloh/gapura/actions/workflows/pages.yml"><img src="https://github.com/khoirulabdulloh/gapura/actions/workflows/pages.yml/badge.svg?branch=main" alt="Dashboard deploy"/></a>
+  <a href="https://github.com/khoirulabdulloh/gapura/releases"><img src="https://img.shields.io/github/v/release/khoirulabdulloh/gapura?include_prereleases&sort=semver" alt="Release"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="License: MIT"/></a>
   <img src="https://img.shields.io/badge/ESP32--C5-PlatformIO-orange?logo=espressif&logoColor=white" alt="ESP32-C5 on PlatformIO"/>
   <img src="https://img.shields.io/badge/Dashboard-TypeScript%20%2B%20Vite-3178c6?logo=typescript&logoColor=white" alt="Dashboard: TypeScript + Vite"/>
 </p>
 
 <p align="center">
-  <a href="https://skillshub-electronics.github.io/gapura/?demo"><b>Try the dashboard demo</b></a> ·
+  <a href="https://khoirulabdulloh.github.io/gapura/?demo"><b>Try the dashboard demo</b></a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="docs/PROTOCOL.md">Protocol</a> ·
   <a href="docs/PLAN.md">Plan and roadmap</a> ·
@@ -45,7 +45,7 @@ Most RFID readers are tied to one PC over one cable. Gapura is a small battery-p
 
 - **Read and write cards:** MIFARE Classic 1K and NTAG/Ultralight (13.56 MHz), plus 125 kHz EM4100 UIDs with an RDM6300.
 - **Three links, one protocol:** Wi-Fi (REST + WebSocket, `http://gapura.local`), Bluetooth LE (Web Bluetooth and mobile apps), USB serial (Web Serial and scripts).
-- **Built-in web dashboard:** mobile-first, served from the device, also [online](https://skillshub-electronics.github.io/gapura/) over Bluetooth or USB in Chrome and Edge.
+- **Built-in web dashboard:** mobile-first, served from the device, also [online](https://khoirulabdulloh.github.io/gapura/) over Bluetooth or USB in Chrome and Edge.
 - **Fits into existing systems:** HTTPS webhook on every tap, or BLE HID keyboard mode that types the card ID.
 - **Card security:** per-card keys and a signed credential (HMAC) stored on the card, bound to the card UID, so edited data or data copied to another card is rejected.
 - **Battery powered:** 18650 cell with the onboard charger, battery level and charge state, deep sleep on critical battery.
@@ -82,7 +82,7 @@ Pin map and power path: [docs/PLAN.md §1](docs/PLAN.md#1-components). Wiring di
 Prerequisites: VS Code + PlatformIO, Node.js 20+, Python 3.10+, Chrome or Edge (for Web Serial and Web Bluetooth).
 
 ```bash
-git clone https://github.com/SkillsHUB-Electronics/gapura.git
+git clone https://github.com/khoirulabdulloh/gapura.git
 cd gapura
 
 # 1. Firmware

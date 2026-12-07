@@ -9,7 +9,7 @@ Dengan ikut berkontribusi, Anda setuju mengikuti [Kode Etik](CODE_OF_CONDUCT.md)
 ## Sebelum mulai
 
 - Baca [README](README.id.md), [docs/PLAN.id.md](docs/PLAN.id.md) (arsitektur dan pekerjaan tersisa), dan [docs/PROTOCOL.md](docs/PROTOCOL.md) (kontrak JSON).
-- Cari dulu [issue](https://github.com/SkillsHUB-Electronics/gapura/issues) yang sudah ada. Untuk perubahan yang lebih besar dari perbaikan kecil, buka issue untuk menyepakati pendekatannya sebelum menulis kode.
+- Cari dulu [issue](https://github.com/khoirulabdulloh/gapura/issues) yang sudah ada. Untuk perubahan yang lebih besar dari perbaikan kecil, buka issue untuk menyepakati pendekatannya sebelum menulis kode.
 - Pekerjaan yang masih terbuka ada di [docs/PLAN.id.md §4.1](docs/PLAN.id.md#41-sisa-pekerjaan). Satu item di sana adalah satu issue dan satu pull request.
 
 ## Menyiapkan lingkungan
@@ -63,7 +63,7 @@ Hanya nilai bawaan pabrik (`kDefaultPassword`, `kDefaultBlePasskey` di `firmware
 
 ## Melaporkan bug dan meminta fitur
 
-Pakai [formulir issue](https://github.com/SkillsHUB-Electronics/gapura/issues/new/choose). Untuk bug, sertakan board, mode reader, versi firmware (perintah `info`), jalur yang dipakai (Wi-Fi, BLE, atau USB), dan log serial. Masalah keamanan dilaporkan lewat [SECURITY.md](SECURITY.md), bukan issue publik.
+Pakai [formulir issue](https://github.com/khoirulabdulloh/gapura/issues/new/choose). Untuk bug, sertakan board, mode reader, versi firmware (perintah `info`), jalur yang dipakai (Wi-Fi, BLE, atau USB), dan log serial. Masalah keamanan dilaporkan lewat [SECURITY.md](SECURITY.md), bukan issue publik.
 
 ## Lisensi
 

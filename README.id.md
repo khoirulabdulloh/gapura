@@ -10,16 +10,16 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SkillsHUB-Electronics/gapura/actions/workflows/ci.yml"><img src="https://github.com/SkillsHUB-Electronics/gapura/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"/></a>
-  <a href="https://github.com/SkillsHUB-Electronics/gapura/actions/workflows/pages.yml"><img src="https://github.com/SkillsHUB-Electronics/gapura/actions/workflows/pages.yml/badge.svg?branch=main" alt="Deploy dashboard"/></a>
-  <a href="https://github.com/SkillsHUB-Electronics/gapura/releases"><img src="https://img.shields.io/github/v/release/SkillsHUB-Electronics/gapura?include_prereleases&sort=semver" alt="Rilis"/></a>
+  <a href="https://github.com/khoirulabdulloh/gapura/actions/workflows/ci.yml"><img src="https://github.com/khoirulabdulloh/gapura/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"/></a>
+  <a href="https://github.com/khoirulabdulloh/gapura/actions/workflows/pages.yml"><img src="https://github.com/khoirulabdulloh/gapura/actions/workflows/pages.yml/badge.svg?branch=main" alt="Deploy dashboard"/></a>
+  <a href="https://github.com/khoirulabdulloh/gapura/releases"><img src="https://img.shields.io/github/v/release/khoirulabdulloh/gapura?include_prereleases&sort=semver" alt="Rilis"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="Lisensi: MIT"/></a>
   <img src="https://img.shields.io/badge/ESP32--C5-PlatformIO-orange?logo=espressif&logoColor=white" alt="ESP32-C5 dengan PlatformIO"/>
   <img src="https://img.shields.io/badge/Dashboard-TypeScript%20%2B%20Vite-3178c6?logo=typescript&logoColor=white" alt="Dashboard: TypeScript + Vite"/>
 </p>
 
 <p align="center">
-  <a href="https://skillshub-electronics.github.io/gapura/?demo"><b>Coba demo dashboard</b></a> ·
+  <a href="https://khoirulabdulloh.github.io/gapura/?demo"><b>Coba demo dashboard</b></a> ·
   <a href="#mulai-cepat">Mulai cepat</a> ·
   <a href="docs/PROTOCOL.md">Protokol</a> ·
   <a href="docs/PLAN.id.md">Rencana dan roadmap</a> ·
@@ -45,7 +45,7 @@ Kebanyakan reader RFID terikat ke satu PC lewat satu kabel. Gapura adalah reader
 
 - **Baca dan tulis kartu:** MIFARE Classic 1K dan NTAG/Ultralight (13,56 MHz), plus UID EM4100 125 kHz dengan RDM6300.
 - **Tiga jalur, satu protokol:** Wi-Fi (REST + WebSocket, `http://gapura.local`), Bluetooth LE (Web Bluetooth dan aplikasi mobile), USB serial (Web Serial dan script).
-- **Dashboard web bawaan:** mobile-first, disajikan dari perangkat, juga [online](https://skillshub-electronics.github.io/gapura/) lewat Bluetooth atau USB di Chrome dan Edge.
+- **Dashboard web bawaan:** mobile-first, disajikan dari perangkat, juga [online](https://khoirulabdulloh.github.io/gapura/) lewat Bluetooth atau USB di Chrome dan Edge.
 - **Mudah disambung ke sistem yang ada:** webhook HTTPS setiap tap, atau mode keyboard BLE HID yang mengetik ID kartu.
 - **Pengamanan kartu:** kunci per kartu dan credential bertanda tangan (HMAC) di kartu yang terikat ke UID kartu, sehingga data yang diubah atau disalin ke kartu lain ditolak.
 - **Bertenaga baterai:** sel 18650 dengan charger onboard, level baterai dan status pengisian, deep sleep saat baterai kritis.
@@ -82,7 +82,7 @@ Peta pin dan jalur daya: [docs/PLAN.id.md §1](docs/PLAN.id.md#1-komponen). Diag
 Kebutuhan: VS Code + PlatformIO, Node.js 20+, Python 3.10+, Chrome atau Edge (untuk Web Serial dan Web Bluetooth).
 
 ```bash
-git clone https://github.com/SkillsHUB-Electronics/gapura.git
+git clone https://github.com/khoirulabdulloh/gapura.git
 cd gapura
 
 # 1. Firmware

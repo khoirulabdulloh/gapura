@@ -13,7 +13,7 @@ Gapura is in early development. Security fixes go into the latest release and `m
 
 **Please do not open a public issue for security problems.**
 
-Report it privately through GitHub: [Report a vulnerability](https://github.com/SkillsHUB-Electronics/gapura/security/advisories/new). Please include:
+Report it privately through GitHub: [Report a vulnerability](https://github.com/khoirulabdulloh/gapura/security/advisories/new). Please include:
 
 - what is affected (firmware, dashboard, protocol, card security) and the version (`info` command),
 - the steps to reproduce,

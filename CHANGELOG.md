@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to Gapura are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/). Release downloads (firmware and dashboard images) are on the [Releases](https://github.com/SkillsHUB-Electronics/gapura/releases) page.
+All notable changes to Gapura are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/). Release downloads (firmware and dashboard images) are on the [Releases](https://github.com/khoirulabdulloh/gapura/releases) page.
 
 ## [Unreleased]
 
@@ -26,5 +26,5 @@ First public release of Gapura in this repository.
 
 - Dashboard on phones: the logo in the header was empty, the connection chip did not shorten long names, and the scan history header and rows wrapped badly.
 
-[Unreleased]: https://github.com/SkillsHUB-Electronics/gapura/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/SkillsHUB-Electronics/gapura/releases/tag/v0.1.0
+[Unreleased]: https://github.com/khoirulabdulloh/gapura/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/khoirulabdulloh/gapura/releases/tag/v0.1.0

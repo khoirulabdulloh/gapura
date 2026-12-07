@@ -9,7 +9,7 @@ By taking part you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 ## Before you start
 
 - Read the [README](README.md), [docs/PLAN.md](docs/PLAN.md) (architecture and remaining work) and [docs/PROTOCOL.md](docs/PROTOCOL.md) (the JSON contract).
-- Look for an existing [issue](https://github.com/SkillsHUB-Electronics/gapura/issues) first. For anything larger than a small fix, open an issue to agree on the approach before writing code.
+- Look for an existing [issue](https://github.com/khoirulabdulloh/gapura/issues) first. For anything larger than a small fix, open an issue to agree on the approach before writing code.
 - Open work is listed in [docs/PLAN.md §4.1](docs/PLAN.md#41-remaining-work). One item there is one issue and one pull request.
 
 ## Development setup
@@ -63,7 +63,7 @@ Only the factory defaults (`kDefaultPassword`, `kDefaultBlePasskey` in `firmware
 
 ## Reporting bugs and requesting features
 
-Use the [issue forms](https://github.com/SkillsHUB-Electronics/gapura/issues/new/choose). For bugs, include the board, reader mode, firmware version (`info` command), the link you used (Wi-Fi, BLE or USB) and the serial log. Security problems go through [SECURITY.md](SECURITY.md), not public issues.
+Use the [issue forms](https://github.com/khoirulabdulloh/gapura/issues/new/choose). For bugs, include the board, reader mode, firmware version (`info` command), the link you used (Wi-Fi, BLE or USB) and the serial log. Security problems go through [SECURITY.md](SECURITY.md), not public issues.
 
 ## License
 
